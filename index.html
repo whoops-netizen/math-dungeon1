@@ -92,7 +92,7 @@ body {
 		</style>
 		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
-<script>(function(){if(window.__mdAudioTrack)return;window.__mdAudioTrack=true;var ctxs=[];var OAC=window.AudioContext||window.webkitAudioContext;if(OAC){var Wrapped=function(opts){var c=opts!==undefined?new OAC(opts):new OAC();ctxs.push(c);window.__mdAudioCtx=c;return c;};Wrapped.prototype=OAC.prototype;Object.setPrototypeOf(Wrapped,OAC);window.AudioContext=Wrapped;if(window.webkitAudioContext)window.webkitAudioContext=Wrapped;}window.__mdResumeAudio=function(){for(var i=0;i<ctxs.length;i++){try{if(ctxs[i]&&ctxs[i].state!=='running'&&typeof ctxs[i].resume==='function')ctxs[i].resume();}catch(_e){}}};window.__mdIsAudioRunning=function(){if(!ctxs.length)return false;for(var i=0;i<ctxs.length;i++){if(ctxs[i]&&ctxs[i].state==='running')return true;}return false;};var o={capture:true,passive:true};['pointerdown','mousedown','touchstart','keydown','click'].forEach(function(t){window.addEventListener(t,window.__mdResumeAudio,o);});})();</script>
+
 	</head>
 	<body>
 		<canvas id="canvas">
@@ -111,7 +111,7 @@ body {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":26305036,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":29518380,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
