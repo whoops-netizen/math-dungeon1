@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d3h3nc6070nr4"
-path="res://.godot/imported/index.icon.png-c95936578b140f7e3509e33f33cc21cc.ctex"
+path="res://.godot/imported/index.icon.png-66d289e245701a56f9e8112737e5cbdf.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://math-dungeon/index.icon.png"
-dest_files=["res://.godot/imported/index.icon.png-c95936578b140f7e3509e33f33cc21cc.ctex"]
+source_file="res://MathDungeonWeb/index.icon.png"
+dest_files=["res://.godot/imported/index.icon.png-66d289e245701a56f9e8112737e5cbdf.ctex"]
 
 [params]
 
