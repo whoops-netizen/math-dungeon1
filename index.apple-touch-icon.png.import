@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bwuushohpdtrj"
-path="res://.godot/imported/index.apple-touch-icon.png-9c1ea3d565f8f1a6ca1fd1d0b38e4ccb.ctex"
+uid="uid://dquqincrj55m6"
+path="res://.godot/imported/index.apple-touch-icon.png-73bb06b60f02c707a45899398cac1fb4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://math-dungeon/index.apple-touch-icon.png"
-dest_files=["res://.godot/imported/index.apple-touch-icon.png-9c1ea3d565f8f1a6ca1fd1d0b38e4ccb.ctex"]
+source_file="res://web_baru/index.apple-touch-icon.png"
+dest_files=["res://.godot/imported/index.apple-touch-icon.png-73bb06b60f02c707a45899398cac1fb4.ctex"]
 
 [params]
 

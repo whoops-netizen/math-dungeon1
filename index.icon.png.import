@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d3h3nc6070nr4"
-path="res://.godot/imported/index.icon.png-c95936578b140f7e3509e33f33cc21cc.ctex"
+uid="uid://bf2x21514r8xq"
+path="res://.godot/imported/index.icon.png-42e9f39c93ea2ce9b7c2864ca3763bcb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://math-dungeon/index.icon.png"
-dest_files=["res://.godot/imported/index.icon.png-c95936578b140f7e3509e33f33cc21cc.ctex"]
+source_file="res://web_baru/index.icon.png"
+dest_files=["res://.godot/imported/index.icon.png-42e9f39c93ea2ce9b7c2864ca3763bcb.ctex"]
 
 [params]
 
